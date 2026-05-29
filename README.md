@@ -1,6 +1,6 @@
 # OncologyAnalysis
 Processing clinical data from oncology clinical trial.
-
+![img.png](documentation/img.png)
 ## Installation
 #### Download and install Anaconda from the official website: https://www.anaconda.com/download
 #### Open Anaconda Power Shell.
