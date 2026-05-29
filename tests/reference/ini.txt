@@ -1,0 +1,34 @@
+[TRIAL]
+trial = DUMMY
+nb_patients = 200
+followup = 20
+groups = ['Control', 'Experimental']
+visits = ['M1', 'M2', 'M3', 'M4', 'M5', 'M6', 'M7', 'M8', 'M9', 'M10', 'M11', 'M12','M20']
+metric = Volume
+criteria = rRECIST
+
+[EXECUTION]
+reset = False
+report = True
+statistics = True
+parsers = dummy
+analyses = dummy_unit_test_pipe
+save_figure = True
+new_version = True
+
+[ADVANCED]
+id_length = 3
+adjust_pfs = False
+
+[PATH]
+resource = .\data\dummy\metadata.xlsx
+metadata = .\data\dummy\metadata.xlsx
+database = .\data\dummy
+all_data = .\data\dummy\all_data.xlsx
+
+[PARSERS SETUP]
+
+[POPULATION]
+all = 'all'
+lung = ['029', '036', '039', '055', '060', '086', '101', '133', '154', '178']
+
